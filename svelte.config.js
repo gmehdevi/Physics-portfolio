@@ -1,6 +1,6 @@
 import adapter from '@sveltejs/adapter-static';
 
-const base = process.env.NODE_ENV === 'production' ? '/Portfolio' : '';
+const base = process.env.NODE_ENV === 'production' ? '/Physics-portfolio' : '';
 
 const config = {
   compilerOptions: {
